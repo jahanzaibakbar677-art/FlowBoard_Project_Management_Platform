@@ -74,7 +74,7 @@ export function relativeTime(iso: string, now: Date = new Date()): string {
 	if (hours < 24) return `${hours}h ago`;
 	const days = Math.round(hours / 24);
 	if (days < 7) return `${days}d ago`;
-	return formatDate(iso.slice(0, 10));
+	return formatDate(iso);
 }
 
 /** Human label for a due date relative to today: "Due today", "3 days overdue"... */
